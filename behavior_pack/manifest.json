@@ -1,0 +1,31 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Shadow Realm – Behavior Pack",
+    "description": "Shadow Portals, Crystal Boss, Power Crystals. Bedrock 1.21+",
+    "version": [1, 0, 0],
+    "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "min_engine_version": [1, 21, 0]
+  },
+  "dependencies": [
+    {
+      "uuid": "d05a3cf2-83a1-4347-ba12-c576350cda7b",
+      "version": [1, 0, 0]
+    }
+  ],
+  "modules": [
+    {
+      "type": "behavior",
+      "uuid": "11111111-2222-3333-4444-555555555555",
+      "version": [1, 0, 0],
+      "description": "Behavior data for Shadow Realm"
+    },
+    {
+      "type": "javascript",
+      "uuid": "22222222-3333-4444-5555-666666666666",
+      "version": [1, 0, 0],
+      "description": "Scripting module for Shadow Realm",
+      "entry": "scripts/index.js"
+    }
+  ]
+}
