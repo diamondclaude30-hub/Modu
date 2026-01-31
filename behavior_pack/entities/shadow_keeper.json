@@ -1,0 +1,67 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "shadow_realm:shadow_keeper",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 120,
+        "max": 120
+      },
+      "minecraft:attack": {
+        "damage": 18
+      },
+      "minecraft:movement": {
+        "value": 0.22
+      },
+      "minecraft:collision_box": {
+        "width": 1.2,
+        "height": 2.8
+      },
+      "minecraft:hitbox": {
+        "width": 1.2,
+        "height": 2.8,
+        "origin": [-0.6, 0, -0.6]
+      },
+      "minecraft:target_hardness": {
+        "value": 32
+      },
+      "minecraft:despawn": {
+        "natural_despawn": true,
+        "player_nearby": {
+          "player_range_in_blocks": 96
+        },
+        "timer_after_stop": {
+          "timeout": 30
+        }
+      },
+      "minecraft:follow_target": {
+        "max_dist": 48,
+        "within_range_dist": 6,
+        "reevaluate_time": 5,
+        "use_navigation": true,
+        "ignore_visibility": true,
+        "family": ["player"]
+      },
+      "minecraft:loot": {
+        "table": "shadow_realm:shadow_keeper_loot"
+      },
+      "minecraft:experience_reward": {
+        "on_death": "Math.floor(Math.random() * 20) + 15"
+      },
+      "minecraft:custom_particles": {
+        "type": "minecraft:dust",
+        "params": {
+          "color": [0.3, 0.0, 0.6],
+          "size": 1.5
+        }
+      }
+    },
+    "events": {},
+    "event_triggers": {}
+  }
+}
