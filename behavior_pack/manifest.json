@@ -7,12 +7,18 @@
     "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
     "min_engine_version": [1, 21, 0]
   },
+  "dependencies": [
+    {
+      "uuid": "d05a3cf2-83a1-4347-ba12-c576350cda7b",
+      "version": [1, 0, 0]
+    }
+  ],
   "modules": [
     {
-      "type": "data_module",
+      "type": "behavior",
       "uuid": "11111111-2222-3333-4444-555555555555",
       "version": [1, 0, 0],
-      "description": "Data module for Shadow Realm"
+      "description": "Behavior data for Shadow Realm"
     },
     {
       "type": "javascript",
